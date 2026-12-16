@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="700" viewBox="0 0 620 700" role="img" aria-labelledby="title desc">
+  <title id="title">MetaCare Health Insight — Animated Transparent Illustration</title>
+  <desc id="desc">Ilustrasi transparan organ paru-paru, jantung, ginjal, dan kartu informasi dengan animasi halus.</desc>
+  <defs>
+    <linearGradient id="lungL" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7be0d2"/><stop offset="1" stop-color="#27b8ad"/></linearGradient>
+    <linearGradient id="lungR" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#45c9bd"/><stop offset="1" stop-color="#159d9c"/></linearGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9aaa"/><stop offset="1" stop-color="#e94470"/></linearGradient>
+    <linearGradient id="kidney" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb69e"/><stop offset="1" stop-color="#f17f70"/></linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#6aaba4" flood-opacity=".16"/></filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 32s linear infinite}
+      .orbit-dash{transform-box:fill-box;transform-origin:center;animation:orbit 42s linear infinite reverse}
+      .lungs{transform-box:fill-box;transform-origin:center;animation:breathe 3.8s ease-in-out infinite}
+      .heart{transform-box:fill-box;transform-origin:50% 65%;animation:heartbeat 1.45s ease-in-out infinite}
+      .kidneys{transform-box:fill-box;transform-origin:center;animation:float 4.5s ease-in-out infinite}
+      .card-left{transform-box:fill-box;transform-origin:center;animation:float 5s ease-in-out infinite}
+      .card-right{transform-box:fill-box;transform-origin:center;animation:float 5.4s ease-in-out infinite reverse}
+      .label-dot{animation:blink 2s ease-in-out infinite}
+      .spark{animation:twinkle 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes heartbeat{0%,100%{transform:scale(1)}12%{transform:scale(1.07)}24%{transform:scale(1)}38%{transform:scale(1.045)}52%{transform:scale(1)}}
+      @keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.045,1.035)}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      @keyframes orbit{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+      @keyframes blink{0%,100%{opacity:.45}50%{opacity:1}}
+      @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.35)}}
+      @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+    </style>
+  </defs>
+
+  <!-- No background rectangle: the SVG canvas remains transparent. -->
+  <g class="orbit" fill="none" stroke="#a8e5db" stroke-width="1" opacity=".75">
+    <ellipse cx="292" cy="376" rx="242" ry="203" transform="rotate(-8 292 376)"/>
+  </g>
+  <g class="orbit-dash" fill="none" stroke="#c5eee7" stroke-width=".8" stroke-dasharray="2 5" opacity=".85">
+    <ellipse cx="292" cy="376" rx="224" ry="190" transform="rotate(8 292 376)"/>
+  </g>
+  <circle class="spark" cx="180" cy="237" r="3" fill="#8fe8dc" opacity=".7"/>
+  <circle class="spark" cx="468" cy="520" r="2.5" fill="#8fe8dc" opacity=".8" style="animation-delay:1s"/>
+  <circle class="spark" cx="385" cy="190" r="2" fill="#8fe8dc" opacity=".6" style="animation-delay:1.7s"/>
+
+  <!-- Top label -->
+  <circle class="label-dot" cx="414" cy="134" r="5" fill="#ef8194" opacity=".9"/>
+  <circle cx="414" cy="134" r="10" fill="#ef8194" opacity=".12"/>
+  <text x="428" y="138" fill="#819c9b" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2">HEALTH INSIGHT</text>
+  <text x="528" y="138" fill="#139e98" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1">01</text>
+
+  <!-- Airway -->
+  <path d="M292 201 L292 320 M292 316 L259 344 M292 316 L325 344" fill="none" stroke="#c8f5ed" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M292 204 L292 317 M292 316 L260 344 M292 316 L324 344" fill="none" stroke="#e7fffa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+
+  <!-- Lungs -->
+  <g class="lungs">
+    <path d="M279 283 C246 284 218 304 204 342 C187 386 187 432 210 444 C234 457 265 434 276 403 C284 381 282 337 279 283Z" fill="url(#lungL)"/>
+    <path d="M305 283 C338 284 366 304 380 342 C397 386 397 432 374 444 C350 457 319 434 308 403 C300 381 302 337 305 283Z" fill="url(#lungR)"/>
+    <path d="M228 345 C214 372 212 400 224 418 M355 345 C369 372 371 400 359 418" fill="none" stroke="#b5f2e9" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+    <path d="M292 322 L292 383 M292 340 L261 365 M292 340 L323 365" fill="none" stroke="#d9fff7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+  </g>
+
+  <!-- Kidneys -->
+  <g class="kidneys">
+    <path d="M229 432 C204 416 180 437 183 466 C185 492 204 508 224 496 C240 486 243 466 232 455 C226 449 224 441 229 432Z" fill="url(#kidney)" stroke="#ffd0bd" stroke-width="3"/>
+    <path d="M355 432 C380 416 404 437 401 466 C399 492 380 508 360 496 C344 486 341 466 352 455 C358 449 360 441 355 432Z" fill="url(#kidney)" stroke="#ffd0bd" stroke-width="3"/>
+    <path d="M202 466 Q213 453 228 465 M376 466 Q387 453 402 465" fill="none" stroke="#fff0e9" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Heart -->
+  <g class="heart" filter="url(#glow)">
+    <path d="M292 498 C275 482 239 462 239 430 C239 402 267 382 291 406 C315 382 345 402 345 430 C345 462 309 482 292 498Z" fill="url(#heart)" stroke="#ffb5c0" stroke-width="4" filter="url(#shadow)"/>
+    <path d="M291 404 C279 389 281 369 292 358 C304 372 304 390 294 405" fill="none" stroke="#f47791" stroke-width="8" stroke-linecap="round"/>
+    <path d="M292 408 C283 426 286 450 298 465 M292 432 L270 421 M296 442 L316 430" fill="none" stroke="#ffd5dc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M260 419 Q271 410 282 417" fill="none" stroke="#ffd5dc" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <!-- Left floating info card -->
+  <g class="card-left" filter="url(#shadow)">
+    <rect x="20" y="242" width="212" height="61" rx="15" fill="#fff" fill-opacity=".96" stroke="#edf5f3"/>
+    <rect x="36" y="257" width="34" height="32" rx="9" fill="#fff0f2"/>
+    <path d="M53 281 C48 276 45 272 45 267 C45 262 51 261 53 266 C56 261 62 262 62 267 C62 272 58 276 53 281Z" fill="#e97891"/>
+    <text x="81" y="268" fill="#263d49" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">Metabolic Insight</text>
+    <text x="81" y="285" fill="#9aabad" font-family="Inter,Arial,sans-serif" font-size="9">Kenali indikator kesehatan</text>
+    <path d="M208 277 L215 270 M210 270 L215 270 L215 275" fill="none" stroke="#36b6a9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right floating info card -->
+  <g class="card-right" filter="url(#shadow)">
+    <rect x="389" y="467" width="166" height="60" rx="15" fill="#fff" fill-opacity=".96" stroke="#edf5f3"/>
+    <rect x="405" y="482" width="33" height="32" rx="9" fill="#e9f8f5"/>
+    <path d="M421 488 V508 M412 498 H430 M415 492 L427 504 M427 492 L415 504" stroke="#38b5a9" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="448" y="491" fill="#263d49" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">Expert System</text>
+    <text x="448" y="508" fill="#9aabad" font-family="Inter,Arial,sans-serif" font-size="9">Forward Chaining + CF</text>
+  </g>
+
+  <!-- Bottom label -->
+  <circle class="label-dot" cx="166" cy="628" r="5" fill="#30b9a9"/>
+  <circle cx="166" cy="628" r="10" fill="#30b9a9" opacity=".12"/>
+  <text x="181" y="632" fill="#829e9d" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.7">HEALTHY KNOWLEDGE, BETTER DECISIONS</text>
+</svg>

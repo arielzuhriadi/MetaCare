@@ -1,0 +1,451 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* halaman utama */
+    --background: #F5F8F7;
+    /* kartu, kolom */
+    --surface: #FFFFFF;
+    /* text utama */
+    --text: #14302E;
+    /* text bantu */
+    --muted: #4F6664;
+    /* tombol, progres, teks putih */
+    --primary: #0E6B63;
+    /* hover, text diatas tint */
+    --primary-dark: #0A4F49;
+    /* pilihan aktif. teks gelap */
+    --tint: #DDEEEA;
+    /* disclaimer */
+    --notice: #FFF4E0;
+    /* batas kolom */
+    --field-border: #728D89;
+    /* pesan galat */
+    --error: #8A2B12;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* 400, 500, 600, 700, dan 800 */
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    background-color: var(--background);
+}
+
+img {
+    max-width: 100%;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: var(--surface);
+    box-shadow: 2px 2px 5px 0px var(--tint);
+    padding-top: 20px;
+    padding-bottom: 20px;
+    z-index: 100;
+}
+
+.container {
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-nav {
+    width: auto;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-nav img {
+    width: clamp(40px, 4.5vw, 64px);
+    height: auto;
+}
+
+.logo-nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.logo-nav a span {
+    color: var(--primary);
+}
+
+.right-nav .stepper {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.step {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    color: #7c8c8a;
+}
+
+.step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    background: #dce5e3;
+    color: #3f4f4d;
+}
+
+.step.active {
+    color: #0e6b63;
+}
+
+.step.active .step-num {
+    background: #0e6b63;
+    color: #ffffff;
+}
+
+/* END OFF HEADER */
+
+/* MAIN CONTENT */
+main {
+    padding-top: 120px;
+    padding-bottom: 80px;
+}
+
+/* layout dua kolom: form di kiri, ringkasan di kanan */
+main>.container {
+    align-items: flex-start;
+    gap: 32px;
+}
+
+section {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+section h2 {
+    font-size: 28px;
+}
+
+section p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 2vh;
+}
+
+section a {
+    color: var(--error);
+    margin-top: 2vh;
+    align-self: flex-start;
+}
+
+/* CARD FORM */
+.box-form {
+    margin-top: 4vh;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+
+.card-items {
+    width: 100%;
+    padding: 3vh;
+    background-color: var(--surface);
+    border: 1px solid var(--field-border);
+    border-radius: 10px;
+}
+
+.card-items h3 {
+    font-size: 18px;
+}
+
+.form-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.form-group-items {
+    width: 45%;
+    margin-top: 2vh;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+.form-group-items span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--muted);
+}
+
+input,
+select {
+    padding: 10px;
+    width: 100%;
+    max-width: 100%;
+}
+
+input[type="checkbox"] {
+    width: auto;
+}
+
+#satu {
+    width: 45%;
+}
+
+#dua {
+    width: 30%;
+}
+
+/* END OFF CARD FROM */
+
+
+/* SIBAR CONTENT */
+aside {
+    width: 340px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.box-items-side {
+    background: #ffffff;
+    border: 1px solid var(--muted);
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.box-items-side p {
+    margin: 0;
+}
+
+.box-in-items-side {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.box-in-items-side h1 {
+    margin: 0;
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 800;
+    color: #0e6b63;
+}
+
+/* Daftar Kelengkapan Data */
+.checklist-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: #14302e;
+}
+
+.checklist-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 16px;
+    color: #14302e;
+}
+
+.check-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #8a9e9b;
+    background: #ffffff;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.check-item.done .check-icon {
+    border-color: #0e6b63;
+    background: #0e6b63;
+}
+
+.checklist-note {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #556866;
+}
+
+.btn-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+}
+
+.btn-sidebar a {
+    text-decoration: none;
+}
+
+.btn-sidebar .lanjut {
+    background-color: var(--primary-dark);
+    border-radius: 10px;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    text-align: center;
+    color: var(--surface);
+    font-weight: bold;
+}
+
+.btn-sidebar .kembali {
+    text-align: center;
+    text-decoration: underline;
+    color: var(--muted);
+}
+
+/* END OFF DIBAR CONTENT */
+/* END OFF MAI CONTENT */
+
+/* ================= RESPONSIVE ================= */
+
+/* Sidebar menempel saat scroll, hanya bila layar cukup tinggi */
+@media (min-width: 901px) and (min-height: 820px) {
+    aside {
+        position: sticky;
+        top: 110px;
+    }
+}
+
+/* Laptop kecil / tablet landscape */
+@media (max-width: 1100px) {
+    .container {
+        width: 90%;
+    }
+}
+
+/* Tablet portrait: sidebar pindah ke bawah form */
+@media (max-width: 900px) {
+
+    main>.container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 24px;
+    }
+
+    section,
+    aside {
+        width: 100%;
+    }
+
+    /* cegah iOS memperbesar layar otomatis saat kolom diketuk */
+    input,
+    select {
+        font-size: 16px;
+    }
+}
+
+/* Smartphone */
+@media (max-width: 700px) {
+
+    header {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    main {
+        padding-top: 92px;
+        padding-bottom: 56px;
+    }
+
+    .logo-nav a {
+        font-size: 22px;
+    }
+
+    .right-nav .stepper {
+        gap: 12px;
+    }
+
+    .right-nav .stepper span:not(.step-num) {
+        display: none;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    .card-items {
+        padding: 20px;
+    }
+
+    /* semua kolom isian jadi satu kolom penuh */
+    .form-group-items,
+    #satu,
+    #dua,
+    #tiga {
+        width: 100%;
+    }
+
+    .box-items-side {
+        padding: 18px;
+    }
+
+    .box-in-items-side h1 {
+        font-size: 40px;
+    }
+
+    .check-item {
+        font-size: 15px;
+    }
+
+    .btn-sidebar .lanjut {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+}
+
+/* Smartphone kecil */
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+}

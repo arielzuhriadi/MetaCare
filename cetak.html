@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaCare Intelegence - Laporan Hasil Skrining</title>
+    <link rel="stylesheet" href="assets/styles/cetak.css">
+    <link rel="icon" href="assets/img/favincon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="toolbar">
+        <a href="hasil.html">&larr; Kembali ke Hasil</a>
+        <button type="button" onclick="window.print()">Cetak / Simpan PDF</button>
+    </div>
+
+    <div class="page">
+        <div class="kop">
+            <div class="brand">
+                <img src="assets/img/logo.png" alt="Logo MetaCare" onerror="this.style.display='none'">
+                <div>
+                    <h1>Meta<span>Care</span> Intelegence</h1>
+                    <p>Sistem Pakar Skrining Dini Gangguan Metabolik</p>
+                </div>
+            </div>
+            <div class="meta">
+                <div>Tanggal cetak</div>
+                <strong id="tgl-cetak">-</strong>
+                <div id="no-laporan">-</div>
+            </div>
+        </div>
+
+        <h2 class="title">Laporan Hasil Analisis Kesehatan Metabolik</h2>
+        <p class="subtitle">Perhitungan menggunakan aturan klinis (Forward Chaining) dan metode <i>Certainty Factor</i>
+            berdasarkan data tubuh serta tingkat keyakinan gejala yang diisi.</p>
+
+        <!-- Hasil utama -->
+        <section>
+            <div class="hero">
+                <span class="badge" id="risk-badge">-</span>
+                <h4 id="primary-diagnosis">-</h4>
+                <p id="diagnosis-summary">-</p>
+                <div class="cf-head">
+                    <span>Tingkat Keyakinan Sistem (CF)</span>
+                    <strong id="cf-percent">0%</strong>
+                </div>
+                <div class="bar">
+                    <div id="cf-bar" style="width:0%"></div>
+                </div>
+                <small>Nilai gabungan dari parameter objektif dan gejala subjektif (skala 0% – 100%).</small>
+            </div>
+        </section>
+
+        <!-- Data diri + ukuran tubuh -->
+        <section class="grid2">
+            <div>
+                <h3>Data Diri</h3>
+                <table class="kv" id="tbl-diri"></table>
+            </div>
+            <div>
+                <h3>Ukuran Tubuh &amp; Tekanan Darah</h3>
+                <table class="kv" id="tbl-tubuh"></table>
+            </div>
+        </section>
+
+        <!-- Evaluasi parameter -->
+        <section>
+            <h3>Evaluasi Parameter Tubuh &amp; Laboratorium</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th class="num">Nilai Anda</th>
+                        <th>Acuan</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tbl-metrik"></tbody>
+            </table>
+        </section>
+
+        <!-- Gejala -->
+        <section>
+            <h3>Gejala yang Dilaporkan</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kode</th>
+                        <th>Keluhan</th>
+                        <th>Tingkat Keyakinan</th>
+                        <th class="num">Bobot</th>
+                    </tr>
+                </thead>
+                <tbody id="tbl-gejala"></tbody>
+            </table>
+        </section>
+
+        <!-- Kebiasaan -->
+        <section>
+            <h3>Faktor Kebiasaan &amp; Riwayat</h3>
+            <div class="pills" id="habit-pills"></div>
+        </section>
+
+        <!-- Saran -->
+        <section>
+            <h3>Saran Tindak Lanjut</h3>
+            <ul class="advice" id="advice-list"></ul>
+        </section>
+
+        <section>
+            <div class="notice">
+                <b>Catatan Penting:</b> Hasil dari MetaCare Intelegence merupakan alat bantu skrining awal, bukan
+                diagnosis medis resmi. Konsultasikan hasil ini dengan dokter atau tenaga kesehatan untuk pemeriksaan
+                lebih lanjut.
+            </div>
+        </section>
+
+        <div class="ttd">
+            <div>
+                <span id="ttd-tempat">Dicetak pada</span> <span id="ttd-tgl"></span>
+                <div class="line">Pemeriksa / Tenaga Kesehatan</div>
+            </div>
+        </div>
+
+        <footer>
+            <span>MetaCare Intelegence &middot; Skrining awal, bukan diagnosis</span>
+            <span id="foot-id"></span>
+        </footer>
+    </div>
+
+    <script src="assets/javascript/metacare.js"></script>
+    <script src="assets/javascript/cetak.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaCare Intelegence</title>
+    <link rel="icon" href="assets/img/favincon.png" type="image/x-icon">
+    <!-- link css -->
+    <link rel="stylesheet" href="assets/styles/kuesioner.css">
+    <!-- link font css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- link cdn fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo-nav">
+                <img src="assets/img/logo.png" alt="logo" width="20%">
+                <a href="index.html">Meta<span>Care</span></a>
+            </div>
+            <div class="right-nav">
+                <nav class="stepper" aria-label="Langkah skrining">
+                    <a href="form.html" class="step active">
+                        <span class="step-num">1</span>
+                        <span>Data tubuh</span>
+                    </a>
+                    <a href="kuesioner.html" class="step active">
+                        <span class="step-num">2</span>
+                        <span>Gejala</span>
+                    </a>
+                    <a href="hasil.html" class="step">
+                        <span class="step-num">3</span>
+                        <span>Hasil</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <div class="container">
+            <section>
+                <h2>Seberapa yakin Anda mengalami ini?</h2>
+                <p>Pilih satu jawaban untuk tiap keluhan, sesuai kondisi Anda belakangan ini. Tidak ada jawaban benar
+                    atau salah. Pilih "Tidak" bila Anda tidak mengalaminya.</p>
+
+                <div class="box-form">
+
+                    <form action="" method="post" autocomplete="off">
+                        <div class="card">
+
+                            <!-- card Polidipsia · F01 -->
+                            <div class="card-items">
+                                <h3>Saya sering merasa haus berlebihan</h3>
+                                <p>Polidipsia · <b>F01</b></p>
+                                <div class="form-group">
+                                    <div class="form-group-items" id="tiga">
+                                        <select name="F01" data-fakta="F01">
+                                            <option value=""></option>
+                                            <option value="0">Tidak 0,0</option>
+                                            <option value="0.2">Kurang Yakin 0,2</option>
+                                            <option value="0.5">Cukup Yakin 0,5</option>
+                                            <option value="0.8">Yakin 0,8</option>
+                                            <option value="1">Sangat Yakin 1,0</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- card Poliuria · F02 -->
+                            <div class="card-items">
+                                <h3>Saya sering buang air kecil, terutama malam hari</h3>
+                                <p>Poliuria · <b>F02</b></p>
+                                <div class="form-group">
+                                    <div class="form-group-items" id="tiga">
+                                        <select name="F02" data-fakta="F02">
+                                            <option value=""></option>
+                                            <option value="0">Tidak 0,0</option>
+                                            <option value="0.2">Kurang Yakin 0,2</option>
+                                            <option value="0.5">Cukup Yakin 0,5</option>
+                                            <option value="0.8">Yakin 0,8</option>
+                                            <option value="1">Sangat Yakin 1,0</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- card Poliuria · F02 -->
+                            <div class="card-items">
+                                <h3>Berat badan saya turun tanpa sebab yang jelas</h3>
+                                <p>Penurunan berat badan · <b>F03</b></p>
+                                <div class="form-group">
+                                    <div class="form-group-items" id="tiga">
+                                        <select name="F03" data-fakta="F03">
+                                            <option value=""></option>
+                                            <option value="0">Tidak 0,0</option>
+                                            <option value="0.2">Kurang Yakin 0,2</option>
+                                            <option value="0.5">Cukup Yakin 0,5</option>
+                                            <option value="0.8">Yakin 0,8</option>
+                                            <option value="1">Sangat Yakin 1,0</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- card Kelelahan · F08 -->
+                            <div class="card-items">
+                                <h3>Saya sering merasa lelah atau lesu berlebihan</h3>
+                                <p>Kelelahan · <b>F08</b></p>
+                                <div class="form-group">
+                                    <div class="form-group-items" id="tiga">
+                                        <select name="F08" data-fakta="F08">
+                                            <option value=""></option>
+                                            <option value="0">Tidak 0,0</option>
+                                            <option value="0.2">Kurang Yakin 0,2</option>
+                                            <option value="0.5">Cukup Yakin 0,5</option>
+                                            <option value="0.8">Yakin 0,8</option>
+                                            <option value="1">Sangat Yakin 1,0</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- card riwayat -->
+                            <div class="card-items">
+                                <h3>Kebiasaan dan riwayat <span
+                                        style="font-size: 14px; color: #4F6664;">(opsional)</span>
+                                </h3>
+                                <p>Dipakai untuk menyesuaikan saran di halaman hasil. Tidak mengubah angka keyakinan.
+                                </p>
+                                <div class="form-group">
+                                    <div class="form-group-items" id="riwayat">
+                                        <label class="habit-option">
+                                            <input type="checkbox" name="kebiasaan[]" value="Jarang berolahraga">
+                                            <span>Jarang berolahraga</span>
+                                        </label>
+                                        <label class="habit-option">
+                                            <input type="checkbox" name="kebiasaan[]"
+                                                value="Sering makan atau minum manis">
+                                            <span>Sering makan atau minum manis</span>
+                                        </label>
+                                        <label class="habit-option">
+                                            <input type="checkbox" name="kebiasaan[]" value="Merokok">
+                                            <span>Merokok</span>
+                                        </label>
+                                        <label class="habit-option">
+                                            <input type="checkbox" name="kebiasaan[]"
+                                                value="Ada keluarga dekat dengan diabetes">
+                                            <span>Ada keluarga dekat dengan diabetes</span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </section>
+
+
+            <aside>
+
+                <!-- CARD KEMAJUAN -->
+                <div class="box-items-side progress-card">
+
+                    <h3>Kemajuan</h3>
+
+                    <div class="progress-info">
+                        <h1>3</h1>
+                        <p>dari 4 terjawab</p>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%;"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- CARD DATA TERBACA -->
+                <div class="box-items-side data-card">
+
+                    <h3>Sudah terbaca dari data Anda</h3>
+
+                    <div class="data-badges">
+
+                        <div class="data-badge">
+                            <i class="fa-solid fa-check"></i>
+                            <span>IMT 31,8</span>
+                        </div>
+
+                        <div class="data-badge">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Pinggang 98 cm</span>
+                        </div>
+
+                        <div class="data-badge">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Tekanan darah 128/82</span>
+                        </div>
+
+                        <div class="data-badge">
+                            <i class="fa-solid fa-check"></i>
+                            <span>Data lab (4)</span>
+                        </div>
+
+                    </div>
+
+                    <p class="data-note">
+                        Angka dari pengukuran dianggap pasti, jadi Anda
+                        hanya perlu menilai keluhan yang dirasakan.
+                    </p>
+
+                </div>
+
+
+                <!-- TOMBOL NAVIGASI -->
+                <div class="btn-sidebar">
+
+                    <a href="hasil.html" class="lanjut">
+                        Cek Hasil
+                    </a>
+
+                    <a href="form.html" class="kembali">
+                        Kembali ke data tubuh
+                    </a>
+
+                </div>
+
+            </aside>
+
+
+        </div>
+    </main>
+    <!-- END OFF MAIN CONTENT -->
+
+    <script src="assets/javascript/metacare.js"></script>
+    <script src="assets/javascript/kuesioner.js"></script>
+</body>
+
+</html>

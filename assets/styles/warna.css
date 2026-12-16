@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    /* halaman utama */
+    --background: #F5F8F7;
+    /* kartu, kolom */
+    --surface: #FFFFFF;
+    /* text utama */
+    --text: #14302E;
+    /* text bantu */
+    --muted: #4F6664;
+    /* tombol, progres, teks putih */
+    --primary: #0E6B63;
+    /* hover, text diatas tint */
+    --primary-dark: #0A4F49;
+    /* pilihan aktif. teks gelap */
+    --tint: #DDEEEA;
+    /* disclaimer */
+    --notice: #FFF4E0;
+    /* batas kolom */
+    --field-border: #728D89;
+    /* pesan galat */
+    --error: #8A2B12;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* 400, 500, 600, 700, dan 800 */
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+body {
+    background-color: var(--background);
+}

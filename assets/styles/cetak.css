@@ -1,0 +1,407 @@
+:root {
+    --ink: #1b2b29;
+    --muted: #4F6664;
+    --brand: #2f6f68;
+    --soft: #eef5f4;
+    --line: #d5e1df;
+    --ok: #2e7d4f;
+    --warn: #b7791f;
+    --bad: #c0392b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    color: var(--ink);
+    background: #e9efee;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.toolbar {
+    max-width: 210mm;
+    margin: 16px auto 0;
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.toolbar button,
+.toolbar a {
+    font: inherit;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--brand);
+    background: var(--brand);
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.toolbar a {
+    background: #fff;
+    color: var(--brand);
+}
+
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 12px auto 24px;
+    padding: 16mm 15mm;
+    background: #fff;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, .12);
+}
+
+/* Kop */
+.kop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid var(--brand);
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img {
+    width: 44px;
+    height: auto;
+}
+
+.brand h1 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.brand h1 span {
+    color: var(--brand);
+}
+
+.brand p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.meta {
+    text-align: right;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.meta strong {
+    color: var(--ink);
+}
+
+h2.title {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 2px;
+}
+
+.subtitle {
+    color: var(--muted);
+    margin-bottom: 12px;
+    font-size: 11.5px;
+}
+
+section {
+    margin-bottom: 14px;
+    break-inside: avoid;
+}
+
+h3 {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--brand);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 3px;
+    margin-bottom: 8px;
+}
+
+/* Hasil utama */
+.hero {
+    border: 1.5px solid var(--brand);
+    background: var(--soft);
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 99px;
+    color: #fff;
+    background: var(--warn);
+    margin-bottom: 6px;
+}
+
+.badge.low {
+    background: var(--ok);
+}
+
+.badge.high {
+    background: var(--bad);
+}
+
+.hero h4 {
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.hero p {
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+.cf-head {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.cf-head strong {
+    font-size: 16px;
+}
+
+.bar {
+    height: 10px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    overflow: hidden;
+    margin: 4px 0;
+}
+
+.bar>div {
+    height: 100%;
+    background: var(--brand);
+}
+
+.hero small {
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 5px 8px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+th {
+    background: var(--soft);
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+td.num,
+th.num {
+    text-align: right;
+}
+
+tr {
+    break-inside: avoid;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.kv td:first-child {
+    color: var(--muted);
+    width: 48%;
+}
+
+.kv td:last-child {
+    font-weight: 600;
+}
+
+.tag {
+    font-weight: 700;
+    font-size: 11px;
+}
+
+.tag.ok {
+    color: var(--ok);
+}
+
+.tag.warn {
+    color: var(--warn);
+}
+
+.tag.bad {
+    color: var(--bad);
+}
+
+.tag.na {
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.pill {
+    border: 1px solid var(--line);
+    background: var(--soft);
+    border-radius: 99px;
+    padding: 2px 10px;
+    font-size: 11px;
+}
+
+ul.advice {
+    padding-left: 18px;
+}
+
+ul.advice li {
+    margin-bottom: 4px;
+}
+
+.notice {
+    border: 1px dashed var(--muted);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 11px;
+    color: var(--muted);
+    background: #fafcfc;
+}
+
+.ttd {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 18px;
+    break-inside: avoid;
+}
+
+.ttd div {
+    width: 60mm;
+    text-align: center;
+    font-size: 11px;
+}
+
+.ttd .line {
+    margin-top: 48px;
+    border-top: 1px solid var(--ink);
+    padding-top: 3px;
+    color: var(--muted);
+}
+
+footer {
+    margin-top: 12px;
+    padding-top: 6px;
+    border-top: 1px solid var(--line);
+    font-size: 10px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Tampilan layar di perangkat kecil. Khusus "screen" agar hasil cetak/PDF tetap A4 */
+@media screen and (max-width: 860px) {
+
+    body {
+        font-size: 13px;
+    }
+
+    .toolbar {
+        max-width: none;
+        padding: 0 12px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .page {
+        width: auto;
+        min-height: 0;
+        margin: 12px;
+        padding: 20px 16px;
+    }
+
+    .kop {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .meta {
+        text-align: left;
+    }
+
+    .grid2 {
+        grid-template-columns: 1fr;
+    }
+
+    /* tabel lebar bisa digeser ke samping, halaman tidak ikut melebar */
+    section {
+        overflow-x: auto;
+    }
+
+    section>table {
+        min-width: 520px;
+    }
+
+    .ttd {
+        justify-content: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        background: #fff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .toolbar {
+        display: none;
+    }
+
+    .page {
+        margin: 0;
+        box-shadow: none;
+        width: auto;
+        min-height: auto;
+        padding: 14mm 15mm;
+    }
+}
